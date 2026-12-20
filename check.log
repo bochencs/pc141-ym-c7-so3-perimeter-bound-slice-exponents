@@ -1,0 +1,7 @@
+endpoint entries, sum squares, Haar moment, prefactor 162 81/2 1/2 1/162
+all 12 signed prefix derivatives, scores and same-color projections exact
+delta=2^-5 projected derivative and score errors divided by delta^2 115.5174495 42.8382346
+delta=2^-7 projected derivative and score errors divided by delta^2 127.6461184 40.1145638
+delta=2^-9 projected derivative and score errors divided by delta^2 129.8126574 38.8954323
+delta=2^-11 projected derivative and score errors divided by delta^2 130.2908552 38.5592240
+d=3 values n^3 K(n) for n=1,2,4,8,16 0.1234916 0.2226468 0.1963823 0.1661746 0.1607567

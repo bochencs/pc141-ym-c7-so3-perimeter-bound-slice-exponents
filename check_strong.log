@@ -1,0 +1,6 @@
+C4-C7: 3 color directions, adjacent endpoints, 81 signed path derivatives exact
+B6-B7, C9: 432 quadratic variations with zero projection
+C2: 3 link estimates checked at d=3,4,5,8,16
+D3-D4: beta, alpha, maximum 1 1/5 7/10
+D3-D4: beta, alpha, maximum 18/25 3/10 11/20
+D3-D4: beta, alpha, maximum 14/25 2/5 23/50
